@@ -1,0 +1,1 @@
+Vi har fået udvalgt repræsentant til TV2 mødet, samt kommet frem til diverse spørgsmål til mødet. Vi har fået skrevet lidt mere på inceptionsdokumentet, heri lidt omkring relevante løsninger, detaljeret beskrivelse af essentielle krav mm. Alle var mødt op.
