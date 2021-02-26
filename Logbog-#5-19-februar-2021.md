@@ -1,0 +1,1 @@
+Der blev arbejdet på inceptionsdokumentet, og spørgsmål til Sune blev opstillet. Indledningen blev primært udarbejdet. Alle var mødt op.
