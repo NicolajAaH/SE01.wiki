@@ -1,1 +1,1 @@
-Der blev primært udarbejdet krav og lavet use-case diagram. Yderligere, blev det faglige vidensgrundlag udvidet og formål med og mål for inceptionsfasen. Der blev generelt arbejdet på inceptionsdokumentet, hvor der blev uddybet diverse ting. Alle var mødt op.
+Der blev primært udarbejdet krav og lavet use-case diagram. Yderligere, blev det faglige vidensgrundlag udvidet og formål med og mål for inceptionsfasen. Der blev generelt arbejdet på inceptionsdokumentet, hvor der blev uddybet diverse ting. Alle var mødt op. Der blev afholdt vejledermøde med Sune.
