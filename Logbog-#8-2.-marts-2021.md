@@ -1,0 +1,1 @@
+Vi har haft møde med TV2, hvor der blev snakket om casen, og meget nyt info kom frem. Vi havde herefter møde med vejleder, også arbejdede vi videre på inceptionsdokumentet, hvor problemanalyse, prioritering af krav, tilretning fra mødet med TV2. Vi har planlagt hvad vi skal fredag. Alle var mødt op.
