@@ -1,0 +1,1 @@
+Der er arbejdet mere med inceptionsdokumentet, og der er holdt møde med Lone om diverse spørgsmål. Der er blevet arbejdet med forskellige kategorier i dokumentet, bl.a. risici, prioritering og formål og mål med inceptionsfasen. 
