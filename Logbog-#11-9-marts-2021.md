@@ -1,0 +1,1 @@
+Vi har færdiggjort det meste af inceptionsdokument, undtagen krav, da der mangler undervisning i dette. Ellers er de resterende punkter udfyldt, og der mangler kun detaljer, som gruppen har brug for svar på spørgsmål for at kunne besvare. Vi har haft vejledermøde med Sune. Vi har finpudset rapporten. Alle var mødt op.
