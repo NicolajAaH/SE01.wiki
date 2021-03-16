@@ -1,1 +1,1 @@
-aa
+Vi har idag været igennem reviews af inceptionsdokumentet. Efterfølgende indarbejdede vi forslag og mangler til vores inceptionsdokument.
