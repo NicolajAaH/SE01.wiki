@@ -1,1 +1,1 @@
-Vi har idag været igennem reviews af inceptionsdokumentet. Efterfølgende indarbejdede vi med forslag og mangler til vores inceptionsdokument. Alle var fremmødt idag.
+Vi har idag været igennem reviews af inceptionsdokumentet. Efterfølgende indarbejdede vi forslagene og mangler til vores inceptionsdokument. Yderligere, var der vejledermøde med Sune. Alle var fremmødt idag.
