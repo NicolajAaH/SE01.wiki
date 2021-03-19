@@ -1,0 +1,1 @@
+Vi har ordnet de sidste ting på inceptionsdokumentet, og rettet grammatik. Derefter blev inceptionsdokumentet afleveret, og vejlederindkaldelse blev sendt til Sune. Yderligere, var der et kort møde med Lone om de forskellige faser. Alle var mødt op.
