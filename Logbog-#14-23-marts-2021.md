@@ -1,0 +1,1 @@
+Vi er begyndt på projektrapporten, og begyndt på elaborationsfasen. Scrum og UP er tænkt over, og en product backlog er opstillet. Herefter er den videregående analyse begyndt. Alle var mødt op.
