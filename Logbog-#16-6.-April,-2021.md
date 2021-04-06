@@ -1,0 +1,1 @@
+Vi har udarbejdet detaljerede brugsmønstre og foretaget brugsmønsterrealiseringer, hvilket indebar påbegyndelsen af et klassediagram. Samt statusopdatering med vejleder. Alle fremmødt.
