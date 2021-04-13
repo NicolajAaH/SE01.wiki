@@ -1,0 +1,1 @@
+Møde med Vejleder, på baggrund af detaljeret brugsmønstre og checklisten for projektrapport. Vi har arbejdet på product backlog, kodeskelet og indledning af projektrapport. Alle fremmødt
