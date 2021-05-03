@@ -1,0 +1,2 @@
+Gruppen arbejdede videre på projektrapporten. Tjekkede samtidigt flere a diagrammerne til rapporten igennem og traf en række beslutninger af hensyn til rapportopsætning samt kode. 
+Alle gruppemedlemmer fremmødte.
