@@ -1,0 +1,1 @@
+Der er arbejdet på koden og projektrapporten hele dagen, bl.a. database, rapportering og resterende analyse i rapporten. Der er sendt indkaldelse, herunder spørgsmål, til vejleder. Alle var mødt op.
