@@ -1,0 +1,1 @@
+Første udkast til diskussionen udarbejdet, samt et kig på mulige emner til perspektiveringen. Yderligere arbejde med koden, primært omhandlende testfasen som kræver brug af DBUnit for tests af systemets database. Alle gruppemedlemmer fremmødte. 
