@@ -1,0 +1,1 @@
+Gruppen arbejdede videre på rapporten og koden. Databasen tager god form og det meste er begyndt at være implementeret på en god måde. Alle gruppemedlemmer fremmødte. 
