@@ -1,0 +1,1 @@
+Rapporten og koden tager fin form og arbejdet skyder god fart. Mindre problemer er blevet løst da små dele af rapporten skulle skrives om. Alle gruppemedlemmer fremmødte.
