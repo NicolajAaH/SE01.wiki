@@ -1,0 +1,1 @@
+Primært fokus på rapporten. Møde med vejleder understøttede en række ændringer som vi havde lavet og der blev arbejdet videre på strukturen af rapporten. Dette især vigtigt for opdelingen af første og anden iteration i rapporten. Sandra desværre syg så kunne ikke tage del i det primære arbejde, men arbejdede videre senere ud på aftenen. 
