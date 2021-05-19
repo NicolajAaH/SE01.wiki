@@ -1,0 +1,1 @@
+Gruppen arbejdede videre med diverse diagrammer og skrev videre på rapporten. Alle gruppemedlemmer fremmødte.
