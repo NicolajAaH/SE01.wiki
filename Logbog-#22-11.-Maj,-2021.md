@@ -1,0 +1,1 @@
+Videregående arbejde på krediteringssystemet samt mindre arbejde på rapporten. Alle fremmødte.
