@@ -1,0 +1,1 @@
+Gruppen har arbejdet videre på især koden for at implementere testklasser orienteret til databasen. Arbejdet med DBUnit testene er gået uden nogle særlige problemer. Alle gruppemedlemmer er fremmødte.
