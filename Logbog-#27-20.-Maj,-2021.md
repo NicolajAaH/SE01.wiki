@@ -1,0 +1,1 @@
+Gruppen har arbejdet videre med rapporten med fokus på blandt andet analysen. Gruppen har også arbejdet på at opdatere en række af diagrammerne for at sikre sig at de er up-to-date. Alle gruppemedlemmer fremmødte.
