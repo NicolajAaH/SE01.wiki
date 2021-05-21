@@ -1,0 +1,1 @@
+Gruppen arbejdede videre med rapporten men er dog bekymret for, at der ikke er nok sider tilbage til at få hele rapporten helt færdig til det eftertragtede niveau. De tidligere skrevne dele er også begyndt at blive læst igennem og tjekket for fejl. Alle gruppemedlemmer fremmødte. 
