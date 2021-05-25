@@ -1,0 +1,1 @@
+Gruppen arbejdede videre med de sidste aspekter af rapporten, primært omhandlende diskussionen, perspektiveringen samt procesevalueringen. De sidste dele af rapportens formalia såsom læsevejledningen er også næsten færdige. Alle gruppemedlemmer fremmødte.
