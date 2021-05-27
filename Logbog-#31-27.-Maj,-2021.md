@@ -1,0 +1,1 @@
+Gruppen færdiggjorde de sidste hoveddele af rapporten. Både konklusionen samt det samlede resume er nu færdiggjort hvilket frigør d. 28. til genlæsning af rapporten, korrekturlæsning og kvalitetssikring. Alle gruppemedlemmer fremmødte.
