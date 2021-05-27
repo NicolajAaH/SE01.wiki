@@ -1,0 +1,1 @@
+Gruppen arbejdede videre med de sidste dele af rapporten samt genlæsning af tidligere dele. Rapporten nærmer sig sin fuldførte form. Det primære arbejde omhandlede diskussionen samt procesevalueringen. Alle gruppemedlemmer fremmødte.
