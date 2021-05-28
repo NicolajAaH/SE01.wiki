@@ -1,0 +1,1 @@
+Gruppen færdiggjorde rapporten og gennemførte en fuld gennemgang af grammatikken og opstillingen af rapportens indhold. Checklisten blev samtidigt gennemgået for at sikre at alle punkter var opfyldte. Rapporten blev samme dag afleveret. Alle gruppemedlemmer fremmødte.
